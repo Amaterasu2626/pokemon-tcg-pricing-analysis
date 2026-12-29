@@ -2,7 +2,7 @@
 
 An end-to-end data quality audit, SQL analysis, and Power BI dashboard examining **541 completed Pokémon TCG e-commerce sales** (**$21.59K** gross revenue, **$39.90** average sale price) to identify key pricing drivers and revenue concentration.
 
-**Tech Stack:** MySQL Workbench, Power BI Desktop, GitHub
+**Tech Stack:** MySQL Workbench, Power BI Desktop
 
 ---
 
